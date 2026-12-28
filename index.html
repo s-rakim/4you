@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>For Hope</title>
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="For Hope">
+<meta property="og:description" content="A letter from your Clyde">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--table:#0e4b50;--pad:#ffe67d;--ink:#1c3796;--red:#c4202f;--lh:34px;--m:40px}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip}
+body{margin:0;min-height:100vh;color:var(--ink);background:var(--table);font:700 23px/var(--lh) Gaegu,"Segoe Print","Bradley Hand","Comic Sans MS",cursive;font-size-adjust:.46;overflow-x:clip}
+.table{position:fixed;inset:0;background:radial-gradient(circle at 35% 30%,#2b8a87,#14595c 48%,#08343a 100%)}
+.table::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#04262b55 0 2px,transparent 2px 190px)}
+main{position:relative;width:min(100% - 32px,600px);margin:auto;padding:128px 0 40px}
+.mug{position:absolute;top:-34px;right:-26px;width:176px;overflow:visible}
+.ring{position:absolute;top:22px;left:6px;width:92px;opacity:.4}
+.steam{animation:steam 4s ease-in-out infinite}.steam+.steam{animation-delay:-2s}
+
+.pad{position:relative;z-index:1;min-height:374px;border-radius:5px;box-shadow:0 3px 0 #e2c350,0 6px 0 #f6d968,0 9px 0 #d3b442,0 26px 34px #02191dbb;rotate:-.7deg}
+.pad,.sheet{background:repeating-linear-gradient(transparent 0 32px,#7fa9c4 32px 33px,transparent 33px 34px) 0 1px,var(--pad)}
+.pad::before{content:"";position:absolute;z-index:4;inset:0 0 auto;height:26px;background:linear-gradient(#8d2430,#6c1722);border-radius:5px 5px 0 0;border-bottom:2px dotted #ffe67d}
+.pad::after,.sheet::before{content:"";position:absolute;top:0;bottom:0;left:var(--m);width:5px;border:solid #e2606a;border-width:0 1.5px;pointer-events:none}
+.sheet{position:absolute;inset:0;z-index:2;border-radius:5px;transform-origin:50% 45%}
+.sheet,#letter{padding:68px 18px 34px calc(var(--m) + 14px)}
+p{margin:0 0 var(--lh)}
+s{text-decoration:none;background:linear-gradient(var(--red),var(--red)) 0 56%/0 3px no-repeat;transition:background-size .5s}
+s.on{background-size:100% 3px}
+em{display:block;font-style:normal;color:var(--red);rotate:-2.5deg;font-size:1.12em}
+.c{opacity:0}.c.w{opacity:1}
+#letter .love{margin:0}
+#letter .big{line-height:var(--lh);font-size:1.45em}
+#letter .sign{margin:0;font-size:1.8em;position:relative;width:max-content;padding-bottom:8px}
+#letter .sign svg{position:absolute;left:-6px;bottom:-14px;width:112%;height:20px;overflow:visible}
+#line{clip-path:inset(-10px -10px -10px -10px);transition:clip-path .7s}
+.busy #line{clip-path:inset(-10px 110% -10px -10px)}
+.pen{position:absolute;z-index:5;left:0;top:0;width:128px;height:128px;margin-top:-128px;pointer-events:none;opacity:0;transition:transform .07s linear,opacity .4s}
+.busy .pen{opacity:1}
+
+.bin{position:relative;z-index:2;display:none;justify-content:center;gap:10px;margin-top:26px}
+.js .bin{display:flex}
+.ball{width:84px;height:80px;padding:6px;border:0;background:none;cursor:pointer;opacity:0;filter:drop-shadow(0 9px 6px #02191d99);-webkit-tap-highlight-color:transparent}
+.ball.in{opacity:1}
+.ball:nth-child(2){margin-top:14px;rotate:70deg;filter:drop-shadow(8px 4px 6px #02191d99)}
+.ball:nth-child(3){rotate:-40deg}
+.ball svg{width:100%;height:100%;pointer-events:none}
+.cap{position:relative;color:#fff;text-align:center;margin:6px 0 18px;transition:opacity .6s}
+.busy .cap{opacity:0}
+.row{text-align:center;position:relative}
+button.txt{font:inherit;font-size:20px;color:#fff;background:#04262b88;border:2px solid #ffffff66;border-radius:8px;min-height:46px;padding:4px 20px;cursor:pointer}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#again{display:none}.js #again{display:inline-block}
+
+dialog{border:0;padding:0;background:none;width:min(88vw,420px);color:var(--ink);overflow:visible}
+dialog::backdrop{background:#04262bcc}
+dialog .sheet{position:relative;inset:auto;min-height:250px;padding-top:34px;clip-path:polygon(1% 2%,22% 0,48% 2%,76% 0,99% 3%,98% 30%,100% 58%,98% 97%,70% 99%,41% 97%,16% 100%,0 96%,2% 62%,0 33%)}
+dialog .sheet::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(118deg,transparent 30%,#9c7a1540 30.4%,transparent 42%),linear-gradient(62deg,transparent 55%,#ffffff70 55.4%,transparent 66%),linear-gradient(160deg,transparent 62%,#9c7a1538 62.4%,transparent 75%),linear-gradient(20deg,transparent 24%,#ffffff66 24.4%,transparent 36%)}
+dialog[open]{animation:unfold .45s cubic-bezier(.2,1.2,.4,1)}
+dialog form{text-align:center;margin-top:18px}
+@keyframes unfold{from{transform:scale(.2) rotate(-50deg);opacity:0}}
+@keyframes steam{0%{opacity:0;transform:translateY(12px)}45%{opacity:.55}100%{opacity:0;transform:translateY(-16px)}}
+@media(min-width:640px){:root{--m:64px}body{font-size:25px}.mug{right:-90px;width:210px}main{padding-top:112px}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="table" aria-hidden="true"></div>
+<main id="main">
+  <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6A44 44 0 1 1 18 20" fill="none" stroke="#052b30" stroke-width="5" stroke-linecap="round"/><path d="M50 12A38 38 0 0 1 85 66" fill="none" stroke="#052b30" stroke-width="2"/></svg>
+  <svg class="mug" viewBox="0 0 200 200" aria-hidden="true">
+    <ellipse cx="112" cy="116" rx="82" ry="80" fill="#02191d" opacity=".5"/>
+    <path d="M42 118 8 146" stroke="#d9402f" stroke-width="22" stroke-linecap="round"/><path d="M42 114 10 141" stroke="#f0654f" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="104" cy="98" r="76" fill="#d9402f"/><circle cx="104" cy="98" r="76" fill="none" stroke="#f0654f" stroke-width="7"/>
+    <circle cx="104" cy="98" r="62" fill="#8f2419"/><circle cx="106" cy="101" r="57" fill="#4a2413"/>
+    <path d="M62 84Q76 54 112 54" fill="none" stroke="#a8683c" stroke-width="6" stroke-linecap="round"/>
+    <path class="steam" d="M88 124q-14-16 0-32t0-32" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity="0"/>
+    <path class="steam" d="M116 130q-14-16 0-32t0-32" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity="0"/>
+  </svg>
+
+  <div class="pad" id="pad">
+    <!-- THE LETTER: change any words between the <p> tags -->
+    <article id="letter">
+      <p>My love,</p>
+      <p class="big">Hope, I’m sorry for what I said.</p>
+      <p>No “if”, no excuses. It hurt you, and you didn’t deserve it.</p>
+      <p>My mouth got there before my brain did. That’s how it happened. It doesn’t make it okay.</p>
+      <p>I can’t take the words back. I can be more careful with you, and I can listen when you tell me how they felt.</p>
+      <p>I know you may have some resentment towards me, but I will always be here.</p>
+      <p>I will wait for the moment your heart turns around, and will be waiting for you to take me back.</p>
+      <p>You’re still my Bonnie. I will love you now, forever and always.</p>
+      <p lang="de">Immer und ewig, Schatzi.</p>
+      <p class="love">Love,</p>
+      <p class="sign">your Clyde<svg id="line" viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path d="M2 12Q50 2 97 8Q60 8 34 17" fill="none" stroke="#1c3796" stroke-width="2.5" stroke-linecap="round"/></svg></p>
+    </article>
+    <svg class="pen" id="pen" viewBox="0 0 128 128" aria-hidden="true">
+      <path d="M12 126 40 108 126 22 128 40 50 118Z" fill="#7a5a10" opacity=".25"/>
+      <path d="M0 128 8 108 20 120Z" fill="#c9ced6"/><path d="M8 108 24 90 38 104 20 120Z" fill="#1c3796"/>
+      <path d="M24 90 100 14 114 28 38 104Z" fill="#fff"/><path d="M31 97 107 21 114 28 38 104Z" fill="#c4d2e4"/>
+      <path d="M92 22 106 8Q114 4 119 9T120 22L106 36Z" fill="#1c3796"/><path d="M98 26 62 62" stroke="#0f225f" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <div class="bin" id="bin"></div>
+  <p class="cap" id="cap" hidden>The ones I threw away. Tap one to open it.</p>
+  <div class="row"><button class="txt" id="again" type="button">Skip to the letter</button></div>
+</main>
+
+<dialog id="dlg" aria-label="A draft that was thrown away"><div class="sheet" id="old"></div><form method="dialog"><button class="txt">Throw it away again</button></form></dialog>
+
+<script>
+{
+  // THE THROWN-AWAY DRAFTS: a = start, x = the part crossed out, n = the note in red
+  const drafts = [
+    {a: 'I’d like to blame', x: 'my mouth. It acted alone.', n: 'It did not act alone.'},
+    {a: 'I’m sorry', x: 'if', n: '“If”? Put the pen down, Clyde.'},
+    {a: '', x: 'Roses are red, violets are blue, my mouth ran off without a clue', n: 'It rhymes. It’s still not an apology.'}
+  ];
+  const $ = id => document.getElementById(id);
+  const root = document.documentElement, pad = $('pad'), pen = $('pen'), letter = $('letter'), btn = $('again');
+  const calm = matchMedia('(prefers-reduced-motion:reduce)').matches || !pad.animate;
+  const html = d => `<p>Baby,</p><p>${d.a} <s>${d.x}</s></p><em>${d.n}</em>`;
+  let run = 0, touched = false;
+
+  history.scrollRestoration = 'manual';
+  root.classList.add('js');
+  $('cap').hidden = false;
+  $('bin').innerHTML = drafts.map((d, i) => `<button class="ball" type="button" data-i="${i}" aria-label="Open thrown-away draft ${i + 1}"><svg viewBox="0 0 80 76">
+    <path d="M14 14 32 3 52 8 70 18 77 40 66 62 44 73 20 67 4 46Z" fill="#f5d55c"/>
+    <path d="M14 14 32 3 38 26 20 36Z" fill="#fff0a6"/><path d="M32 3 52 8 58 28 38 26Z" fill="#ffe67d"/>
+    <path d="M52 8 70 18 77 40 58 28Z" fill="#e8c448"/><path d="M38 26 58 28 50 50 30 48Z" fill="#fff3b5"/>
+    <path d="M58 28 77 40 66 62 50 50Z" fill="#cfa934"/><path d="M50 50 66 62 44 73 30 48Z" fill="#dcb840"/>
+    <path d="M20 36 30 48 20 67 4 46Z" fill="#edcb50"/><path d="M41 32 54 33M39 38 51 40M23 20 31 15" stroke="#1c3796" stroke-width="2" stroke-linecap="round"/>
+    <path d="M47 57 58 61" stroke="#c4202f" stroke-width="2"/></svg></button>`).join('');
+  const balls = [...$('bin').children];
+
+  // Wrap every letter so the pen can write them one at a time
+  const split = el => {
+    const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), nodes = [];
+    while (w.nextNode()) nodes.push(w.currentNode);
+    for (const n of nodes) {
+      if (!n.data.trim()) continue;
+      const f = document.createDocumentFragment();
+      for (const ch of n.data) {
+        if (ch === ' ') { f.append(' '); continue; }
+        const s = document.createElement('span');
+        s.className = 'c'; s.textContent = ch; f.append(s);
+      }
+      n.replaceWith(f);
+    }
+  };
+  split(letter);
+
+  const wait = (ms, me) => new Promise((ok, no) => setTimeout(() => me === run ? ok() : no('stopped'), ms));
+  const write = async (el, ms, me) => {
+    for (const c of el.querySelectorAll('.c')) {
+      const p = pad.getBoundingClientRect(), r = c.getBoundingClientRect();
+      pen.style.transform = `translate(${r.right - p.left}px,${r.bottom - p.top - 6 - Math.random() * 6}px)`;
+      c.classList.add('w');
+      if (!touched && r.bottom > innerHeight * .8) scrollBy({top: innerHeight * .35, behavior: 'smooth'});
+      await wait(/[.,?]/.test(c.textContent) ? ms * 6 : ms, me);
+    }
+  };
+  const toss = async (sheet, ball, me) => {
+    const a = pad.getBoundingClientRect(), b = ball.getBoundingClientRect();
+    await sheet.animate([
+      {clipPath: 'polygon(0 0,25% 0,50% 0,75% 0,100% 0,100% 50%,100% 100%,75% 100%,50% 100%,25% 100%,0 100%,0 50%)', transform: 'none'},
+      {clipPath: 'polygon(8% 12%,28% 3%,46% 16%,72% 5%,92% 18%,84% 48%,96% 84%,70% 90%,52% 80%,26% 96%,6% 82%,17% 47%)', transform: 'scale(.62,.7) rotate(-9deg)', offset: .45},
+      {clipPath: 'polygon(20% 24%,34% 12%,50% 18%,68% 12%,82% 28%,88% 50%,80% 74%,66% 86%,50% 82%,32% 88%,16% 72%,12% 48%)', transform: 'scale(.24) rotate(24deg)'}
+    ], {duration: 620, easing: 'ease-in'}).finished;
+    sheet.remove();
+    if (me !== run) return;
+    ball.classList.add('in');
+    const x = a.left + a.width / 2 - b.left - b.width / 2, y = a.top + a.height * .45 - b.top - b.height / 2;
+    await ball.animate([
+      {transform: `translate(${x}px,${y}px) rotate(-200deg) scale(1.15)`, easing: 'ease-out'},
+      {transform: `translate(${x * .5}px,${y - 60}px) rotate(-90deg) scale(1.3)`, offset: .4, easing: 'ease-in'},
+      {transform: 'none', offset: .75, easing: 'ease-out'}, {transform: 'translateY(-16px) rotate(12deg)', offset: .87, easing: 'ease-in'}, {transform: 'none'}
+    ], {duration: 850}).finished;
+  };
+  const finish = () => {
+    run++;
+    pad.querySelectorAll('.sheet').forEach(s => s.remove());
+    letter.hidden = false; pad.style.height = '';
+    letter.querySelectorAll('.c').forEach(c => c.classList.add('w'));
+    balls.forEach(b => b.classList.add('in'));
+    root.classList.remove('busy');
+    btn.textContent = 'Watch me write it again';
+  };
+  const play = async () => {
+    const me = ++run;
+    touched = false;
+    scrollTo(0, 0);
+    root.classList.add('busy');
+    btn.textContent = 'Skip to the letter';
+    balls.forEach(b => b.classList.remove('in'));
+    letter.querySelectorAll('.c').forEach(c => c.classList.remove('w'));
+    letter.hidden = true;
+    try {
+      await wait(700, me);
+      for (const [i, d] of drafts.entries()) {
+        const s = document.createElement('div');
+        s.className = 'sheet'; s.innerHTML = html(d); split(s); pad.append(s);
+        for (const p of s.querySelectorAll('p')) await write(p, 48, me);
+        await wait(650, me);
+        s.querySelector('s').classList.add('on');
+        await wait(700, me);
+        await write(s.querySelector('em'), 40, me);
+        await wait(1000, me);
+        await toss(s, balls[i], me);
+        await wait(250, me);
+      }
+      const from = pad.offsetHeight;
+      letter.hidden = false;
+      const to = pad.offsetHeight;
+      pad.animate([{height: from + 'px'}, {height: to + 'px'}], {duration: 700, easing: 'ease-in-out'});
+      await wait(900, me);
+      for (const p of letter.children) { await write(p, 34, me); await wait(350, me); }
+      finish();
+    } catch (e) { if (e !== 'stopped') { console.error(e); finish(); } }
+  };
+
+  for (const t of ['wheel', 'touchmove']) addEventListener(t, () => touched = true, {passive: true});
+  btn.addEventListener('click', () => {
+    if (root.classList.contains('busy')) { finish(); scrollTo(0, 0); } else play();
+  });
+  $('bin').addEventListener('click', e => {
+    const b = e.target.closest('.ball.in');
+    if (!b || root.classList.contains('busy')) return;
+    $('old').innerHTML = html(drafts[b.dataset.i]);
+    $('old').querySelector('s').classList.add('on');
+    $('dlg').showModal();
+  });
+  $('dlg').addEventListener('click', e => { if (e.target === $('dlg')) $('dlg').close(); });
+
+  if (calm) { finish(); btn.style.display = 'none'; }
+  else if (document.hidden) document.addEventListener('visibilitychange', play, {once: true});
+  else play();
+}
+</script>
+</body>
+</html>
